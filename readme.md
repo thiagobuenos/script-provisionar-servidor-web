@@ -1,0 +1,1 @@
+Script para provisionar um servidor web apache aprendido no curso de fundamentos de Linux na DIO
